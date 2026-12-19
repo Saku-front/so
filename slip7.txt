@@ -1,0 +1,21 @@
+#1
+#ALGEBRIC SUM
+import numpy as np
+A=np.array([0.2,0.4,0.7,0.9])
+B=np.array([0.7,0.1,0.5,0.3])
+print("FUZZY SET A",A)
+print("FUZZY SET B",B)
+def sum(A,B):
+    return A+B-A*B
+print("algebric sum of fuzzy set is",sum(A,B))
+
+
+#2
+A = [0.2, 0.5, 0.7, 0.9]
+
+result = []
+
+for i in range(len(A)):
+    result.append(1 - A[i])
+
+print("Complement:", result)

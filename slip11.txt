@@ -1,0 +1,24 @@
+#1#
+import numpy as np #cartition product 
+a=np.array([0.1,0.3,0.2])
+b=np.array([0.7,0.5,0.9])
+print("fuzzy set 1st",a)
+print("fuzzy set 2nd",b)
+def cartition(a,b):
+    return np.minimum.outer(a,b)
+print("cartesion product",cartition(a,b))
+
+#2#
+A = [0.2, 0.5, 0.7, 0.9] # labda cut
+
+lam = 0.5
+
+result = []
+
+for i in A:
+    if i >= lam:
+        result.append(1)
+    else:
+        result.append(0)
+
+print("Lambda Cut:", result)

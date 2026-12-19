@@ -1,0 +1,21 @@
+#1#
+import numpy as np #cartition product 
+a=np.array([0.1,0.3,0.2])
+b=np.array([0.7,0.5,0.9])
+print("fuzzy set 1st",a)
+print("fuzzy set 2nd",b)
+def cartition(a,b):
+    return np.minimum.outer(a,b)
+print("cartesion product",cartition(a,b))
+
+
+#2#
+A = [0.2, 0.5, 0.7, 0.9]#slip1q2
+B = [0.4, 0.3, 0.8, 0.6]
+
+result = []
+
+for i in range(len(A)):
+    result.append(max(0, A[i] - B[i]))
+
+print("A - B =", result)
